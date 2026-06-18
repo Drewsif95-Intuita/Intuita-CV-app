@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+gunicorn>=22
+msal>=1.28
+requests>=2.31
+pyjwt>=2.8
+cryptography>=42
+python-multipart>=0.0.9
+truststore>=0.10

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internal CV — FSP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=20260618">
+<!-- MSAL browser SDK served locally because corporate CSP blocks the external CDN. -->
+<script src="msal-browser.min.js"></script>
+<script>
+  // Fallback values only. auth.js prefers /api/config, which is backed by
+  // environment variables / Azure App Settings.
+  window.__CONFIG__ = {
+    clientId: "2a673f56-e920-4a05-b268-fda4ea36856c",
+    tenantId: "2b2be886-35a1-46c4-80d7-dd71a5806f75",
+    apiScope: "api://2a673f56-e920-4a05-b268-fda4ea36856c/access_as_user"
+  };
+</script>
+</head>
+<body>
+<div id="root">
+  <div class="loading-full"><span class="spinner"></span></div>
+</div>
+<script src="auth.js?v=20260618"></script>
+<script src="app.js?v=20260618"></script>
+</body>
+</html>
